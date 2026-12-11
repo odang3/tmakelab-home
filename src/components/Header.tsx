@@ -26,6 +26,9 @@ export default function Header() {
               {l.label}
             </Link>
           ))}
+          <a href="/dashboard" aria-current={window.location.pathname === '/dashboard' ? 'page' : undefined}>
+            대시보드
+          </a>
         </nav>
         <ThemeToggle />
         <button
