@@ -10,5 +10,8 @@ export default function ScrollToTop() {
       window.scrollTo(0, 0);
     }
   }, [pathname, hash]);
+  useEffect(() => {
+    window.dispatchEvent(new Event('tml:route-changed'));
+  }, [pathname]);
   return null;
 }
